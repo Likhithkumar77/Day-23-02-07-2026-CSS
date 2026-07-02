@@ -1,0 +1,60 @@
+
+/* Responsive Typography */
+
+body {
+  font-size: 18px;
+  background-color: aquamarine;
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+}
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+}
+
+/* Responsive Spacing */
+.container {
+  padding: 40px;
+  margin: 20px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+    margin: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 10px;
+    margin: 5px;
+  }
+}
+
+
+
+/* Responsive Navigation */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+/* Responsive Images */
+img {
+  max-width: 100%;
+  height: auto;
+}

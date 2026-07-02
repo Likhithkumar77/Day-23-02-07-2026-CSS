@@ -1,0 +1,32 @@
+/* Mobile Device */
+body {
+    background-color: #d4f1f9;
+    font-size: 16px;
+}
+
+
+/* Tablets */
+@media (min-width: 768px) and (max-width: 1023px){
+    body{
+        background-color: #d9f7be;
+        font-size: 18px
+    }
+}
+
+
+/* Laptops */
+@media (min-width: 1024px) and (max-width: 1439px) {
+    body {
+        background-color: #fff3bf;
+        font-size: 20px;
+    }
+}
+
+
+/* Desktop Screens */
+@media (min-width: 1440px) {
+    body {
+        background-color: #ffd6e7;
+        font-size: 22px;
+    }
+}

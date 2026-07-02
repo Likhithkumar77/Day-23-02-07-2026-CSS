@@ -1,0 +1,31 @@
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.box {
+  flex: 1;
+  padding: 20px;
+  background-color: lightblue;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .box {
+    background-color: lightgreen;
+  }
+}
+
+@media (max-width: 480px) {
+  .box {
+    font-size: 14px;
+    padding: 10px;
+    background-color: lightcoral;
+  }
+}
